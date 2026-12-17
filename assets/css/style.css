@@ -408,18 +408,20 @@ p:last-child {
 }
 
 .publication-news {
-  padding: 12px 16px;
-  border-left: 4px solid #e9a826;
-  border-radius: 6px;
-  background: rgba(245, 184, 47, 0.15);
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 16px;
   color: var(--heading);
-  font-size: 16px;
-  font-weight: 500;
-  text-wrap: balance;
 }
 
-.publication-news strong {
-  font-weight: 750;
+.publication-news time {
+  font: 500 13px var(--mono);
+  color: var(--muted);
+}
+
+.publication-news a, .publication-news strong {
+  font-weight: 700;
   white-space: nowrap;
 }
 
