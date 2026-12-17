@@ -407,6 +407,22 @@ p:last-child {
   margin-bottom: 0;
 }
 
+.publication-news {
+  padding: 12px 16px;
+  border-left: 4px solid #e9a826;
+  border-radius: 6px;
+  background: rgba(245, 184, 47, 0.15);
+  color: var(--heading);
+  font-size: 16px;
+  font-weight: 500;
+  text-wrap: balance;
+}
+
+.publication-news strong {
+  font-weight: 750;
+  white-space: nowrap;
+}
+
 /* Research Interests — 3 Full-Width Stacked Cards (clean justification, zero word rivers) */
 .research-grid {
   display: flex;
